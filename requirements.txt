@@ -1,0 +1,10 @@
+streamlit
+pytube
+youtube-transcript-api
+sentence-transformers
+faiss-cpu
+numpy
+google-generativeai
+python-dotenv
+yt-dlp
+langchain
